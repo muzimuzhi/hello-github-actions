@@ -33,6 +33,6 @@ jobs:
       - name: Run labeler
         uses: crazy-max/ghaction-github-labeler@v7
         with:
-          yaml-file: .github/labels-data.yml
+          files: .github/labels-data.yml
           # only update labels if event == workflow_dispatch and dry-run == true
           dry-run: ${{ github.event_name != 'workflow_dispatch' || inputs.dry-run }}
